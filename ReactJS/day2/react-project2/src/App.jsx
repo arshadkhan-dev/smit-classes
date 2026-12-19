@@ -1,5 +1,8 @@
 import Hero from "./Hero";
 import Category from "./Category";
+
+import Card from "./Card";
+
 function App() {
   return (
     <>
@@ -7,6 +10,8 @@ function App() {
       <h2>ReactJS class second</h2>
       <Hero></Hero>
       <Category></Category>
+
+      <Card></Card>
     </>
   );
 }
